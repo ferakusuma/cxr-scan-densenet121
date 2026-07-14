@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Upload Citra - CXR Scan
+    </title>
+
+
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+
+    <!-- ================= NAVBAR ================= -->
+
+
+    <header class="navbar">
+
+
+        <div class="logo">
+
+            <img src="assets/images/logo.png">
+
+            <span>
+                CXR Scan
+            </span>
+
+        </div>
+
+
+
+        <nav>
+
+            <a href="index.html">
+                Beranda
+            </a>
+
+            <a href="index.html#tentang">
+                Tentang
+            </a>
+
+            <a href="index.html#fitur">
+                Fitur
+            </a>
+
+            <a href="index.html#kontak">
+                Kontak
+            </a>
+
+
+        </nav>
+
+
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
+
+    </header>
+
+
+
+
+
+    <!-- ================= UPLOAD SECTION ================= -->
+
+
+    <section class="upload-page">
+
+
+
+        <div class="upload-header">
+
+
+            <h1>
+                Klasifikasi Citra Baru
+            </h1>
+
+
+            <p>
+                Unggah rontgen dada (CXR) Anda untuk diproses oleh
+                sistem klasifikasi AI medis profesional kami.
+            </p>
+
+
+        </div>
+
+
+
+
+
+        <div class="upload-container">
+
+
+
+
+
+            <!-- UPLOAD AREA -->
+
+
+            <div class="drop-area" id="dropArea">
+
+
+                <i data-lucide="cloud-upload"></i>
+
+
+                <h2>
+                    Seret & Lepas File Di Sini
+                </h2>
+
+
+                <p>
+                    Atau klik untuk memilih file dari komputer Anda
+                </p>
+
+
+
+                <div class="format">
+
+                    <span>
+                        JPG
+                    </span>
+
+                    <span>
+                        JPEG
+                    </span>
+
+                    <span>
+                        PNG
+                    </span>
+
+                </div>
+
+
+                <input type="file" id="imageInput" accept=".jpg,.jpeg,.png" hidden>
+
+
+
+            </div>
+
+
+
+
+
+            <!-- INSTRUCTION PANEL -->
+
+
+            <div class="instruction-panel">
+
+
+                <h2>
+                    <i data-lucide="info"></i>
+
+                    Instruksi Penggunaan
+                </h2>
+
+
+
+                <div class="instruction-item">
+
+
+                    <div class="number">
+                        1
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Unggah Citra
+                        </h3>
+
+                        <p>
+                            Pilih file rontgen dada (CXR)
+                            dalam format JPG, JPEG, atau PNG.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+                <div class="instruction-item">
+
+
+                    <div class="number">
+                        2
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Pastikan Kualitas
+                        </h3>
+
+                        <p>
+                            Pastikan gambar tidak buram dan
+                            mencakup seluruh area dada.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+                <div class="instruction-item">
+
+
+                    <div class="number">
+                        3
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Klik Analisis
+                        </h3>
+
+
+                        <p>
+                            Sistem AI DenseNet121 akan
+                            memproses gambar dan memberikan
+                            hasil klasifikasi.
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+        <!-- SECURITY -->
+
+
+        <div class="security-box">
+
+
+            <i data-lucide="shield-check"></i>
+
+
+            <p>
+
+                <b>
+                    Kebijakan Privasi & Keamanan
+                </b>
+
+                <br>
+
+                Data Anda dienkripsi dan diproses secara aman.
+                Citra yang diunggah hanya digunakan untuk
+                klasifikasi dan tidak disimpan secara permanen.
+
+            </p>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+
+    <footer>
+
+
+        <div>
+
+            <b>
+                CXR Scan
+            </b>
+
+
+            <p>
+                © 2026 CXR Scan — Sistem Klasifikasi Citra Chest X-Ray Berbasis DenseNet121.
+            </p>
+
+
+        </div>
+
+
+
+        <div>
+
+            <a>
+                Kebijakan Privasi
+            </a>
+
+            <a>
+                Syarat Layanan
+            </a>
+
+            <a>
+                Disclaimer Medis
+            </a>
+
+            <a>
+                Bantuan
+            </a>
+
+
+        </div>
+
+
+
+    </footer>
+
+
+
+
+
+
+    <script>
+
+        lucide.createIcons();
+
+
+        const dropArea = document.getElementById("dropArea");
+
+        const input = document.getElementById("imageInput");
+
+
+
+        dropArea.addEventListener("click", () => {
+
+            input.click();
+
+        });
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>
